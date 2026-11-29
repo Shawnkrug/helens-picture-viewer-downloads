@@ -1,6 +1,16 @@
 # Helen's Picture Viewer — Fire TV photo collection viewer
 
-## Current test version: V2 / 1.1.0
+## Current test version: V3 / 1.2.0
+
+**[Download V3 Fire Stick APK directly](https://raw.githubusercontent.com/Shawnkrug/helens-picture-viewer-downloads/main/releases/HelensPictureViewer-FireStick-v3-TEST.apk)**
+
+- File: `HelensPictureViewer-FireStick-v3-TEST.apk`
+- Bytes: 250331
+- SHA-256: `583ec7f47667caf373f0842427a0bd79c4648484d9b25ea377aa1008031d759c`
+- QR receiver retry, IP-change detection and QR refresh fixes. Debug signed; physical FireStick QA pending.
+- Use the direct V3 URL in Downloader. The short V2 address below remains a rollback option.
+
+## Previous test version: V2 / 1.1.0
 
 **Fire Stick Downloader (short verified link):** https://is.gd/HelensTV2
 
